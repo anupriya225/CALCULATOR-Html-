@@ -1,0 +1,98 @@
+<html>
+<head>
+<title>cal</title>
+<style>
+body{
+background-image:url("C:\\Users\\pemma\\OneDrive\\Pictures\\calbg.avif");
+background-repeat:no-repeat;
+background-attachment:fixed;
+background-size:cover;
+}
+.calculator{
+width:17%;
+height:55%;
+margin:50px;
+padding-top:158px;
+padding-bottom:50px;
+padding-right:50px;
+padding-left:50px;
+border:solid;
+border-radius:40px;
+border-color:orange;
+background-color:black;
+}
+.display{
+padding-top:20px;
+width:92%;
+height:40px;
+border-color:gray;
+font-size:25px;
+text-align:right;
+border:solid;
+}
+.form{
+width:60px;
+height:50px;
+padding:10px;
+border:none;
+border-radius:150%;
+font-size:20px;
+cursor:pointer;
+background-color:#C0C0C0;
+}
+.button{
+width:60px;
+height:50px;
+padding:10px;
+border:none;
+border-radius:150%;
+font-size:20px;
+cursor:pointer;
+background-color:orange;
+}
+.button2{
+width:60px;
+height:50px;
+padding:10px;
+border:none;
+border-radius:150%;
+font-size:20px;
+cursor:pointer;
+background-color:#666666;
+}
+</style>
+</head>
+<body>
+<center>
+<div class="calculator">
+<form name="form1">
+<input type="text" id="text1" name="answer" class="display"><br>
+<br>
+<input type="button" value="AC" onclick="form1.answer.value+=''" id="clear" class="button2">
+<input type="button" value="()" onclick="form1.answer.value+='()'" class="button2">
+<input type="button" value="%" onclick="form1.answer.value+='%'" class="button2">
+<input type="button" value="/" onclick="form1.answer.value+='/'" class="button"><br>
+<br>
+<input type="button" value="7" onclick="form1.answer.value+='7'" class="form">
+<input type="button" value="8" onclick="form1.answer.value+='8'" class="form">
+<input type="button" value="9" onclick="form1.answer.value+='9'" class="form">
+<input type="button" value="*" onclick="form1.answer.value+='*'" class="button"><br>
+<br>
+<input type="button" value="4" onclick="form1.answer.value+='4'" class="form">
+<input type="button" value="5" onclick="form1.answer.value+='5'" class="form">
+<input type="button" value="6" onclick="form1.answer.value+='6'" class="form">
+<input type="button" value="-" onclick="form1.answer.value+='-'" class="button"><br>
+<br>
+<input type="button" value="1" onclick="form1.answer.value+='1'" class="form">
+<input type="button" value="2" onclick="form1.answer.value+='2'" class="form">
+<input type="button" value="3" onclick="form1.answer.value+='3'" class="form">
+<input type="button" value="+" onclick="form1.answer.value+='+'" class="button"><br>
+<br>
+<input type="button" value="C" onclick="form1.answer.value=''" id="clear" class="form">
+<input type="button" value="0" onclick="form1.answer.value+='0'" class="form">
+<input type="button" value="." onclick="form1.answer.value+='.'" class="form">
+<input type="button" value="=" onclick="form1.answer.value=eval(form1.answer.value)" class="button">
+</div>
+</form>
+</body>
+</html>
